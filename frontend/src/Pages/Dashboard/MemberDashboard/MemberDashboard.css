@@ -1,0 +1,298 @@
+.dashboard-option-content {
+  display: flex;
+  flex-direction: column;
+  flex: 0.75;
+  width: 80vw;
+  overflow-y: scroll;
+}
+
+.member-profile-content,
+.member-activebooks-content,
+.member-reservedbooks-content,
+.member-history-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin: 18px 22px 30px;
+}
+
+.member-empty-state {
+  margin-top: 14px;
+}
+
+.dashboard-option-content::-webkit-scrollbar,
+.member-profile-content::-webkit-scrollbar,
+.member-activebooks-content::-webkit-scrollbar,
+.member-reservedbooks-content::-webkit-scrollbar,
+.member-history-content::-webkit-scrollbar {
+  display: none;
+}
+
+.user-details-topbar {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  justify-content: flex-start;
+  width: 100%;
+  height: fit-content;
+  border-radius: 12px;
+  border: 1px solid #e1e6ee;
+  padding: 20px;
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.user-profileimage {
+  height: 96px;
+  width: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #f1d7b7;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.user-name {
+  margin: 0;
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #1a2b49;
+}
+
+.user-id {
+  margin: 0;
+  font-size: 15px;
+  color: #7c6811;
+  font-weight: bold;
+}
+
+.user-email,
+.user-phone {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #58657a;
+}
+
+.user-details-specific {
+  display: flex;
+  gap: 14px;
+}
+
+.specific-left {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  border: 1px solid #e1e6ee;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 14px 0 0;
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.specific-left-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.specific-left-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.specific-right {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  padding: 18px;
+  border: 1px solid #e1e6ee;
+  border-radius: 12px;
+  margin: 14px 0 0;
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.specific-right-top,
+.specific-right-bottom {
+  display: flex;
+  flex-direction: column;
+  flex: 0.5;
+}
+
+.specific-left-topic {
+  display: flex;
+  flex: 0.5;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.specific-right-topic {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: #324864;
+  font-weight: 700;
+}
+
+.specific-label {
+  font-size: 14px;
+  color: #5b6980;
+  font-weight: 700;
+}
+
+.specific-value {
+  font-size: 16px;
+  color: #1f2d43;
+  font-weight: 600;
+}
+
+.specific-big-number {
+  font-size: 26px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 0 0;
+  color: #1a2b49;
+}
+
+.member-dashboard-heading {
+  margin: 6px 0 14px;
+  font-size: 24px;
+  font-weight: 800;
+  color: #1b2e50;
+}
+
+.activebooks-table {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 12px;
+  margin-bottom: 10px !important;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.activebooks-table td,
+.activebooks-table th {
+  border: 1px solid #e6e9ee;
+  padding: 10px;
+  font-size: 15px;
+}
+
+.activebooks-table th {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: left;
+  background-color: #1b2e50;
+  color: white;
+}
+
+.reservation-cancel-btn {
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid #b44747;
+  background: #c75454;
+  color: #fff;
+  font-size: 13px;
+}
+
+.reservation-cancel-btn:hover {
+  background: #a83d3d;
+}
+
+.reservation-cancel-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.activebooks-table tbody tr {
+  animation: row-fade-up 300ms ease both;
+}
+
+.activebooks-table tbody tr:nth-child(1) { animation-delay: 20ms; }
+.activebooks-table tbody tr:nth-child(2) { animation-delay: 40ms; }
+.activebooks-table tbody tr:nth-child(3) { animation-delay: 60ms; }
+.activebooks-table tbody tr:nth-child(4) { animation-delay: 80ms; }
+.activebooks-table tbody tr:nth-child(5) { animation-delay: 100ms; }
+.activebooks-table tbody tr:nth-child(6) { animation-delay: 120ms; }
+.activebooks-table tbody tr:nth-child(7) { animation-delay: 140ms; }
+.activebooks-table tbody tr:nth-child(8) { animation-delay: 160ms; }
+.activebooks-table tbody tr:nth-child(9) { animation-delay: 180ms; }
+.activebooks-table tbody tr:nth-child(10) { animation-delay: 200ms; }
+
+.dashboard-section.active {
+  animation: section-fade-in 220ms ease;
+}
+
+.dashboard-section-content {
+  animation: section-content-slide 260ms ease;
+}
+
+@keyframes section-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes section-content-slide {
+  from {
+    opacity: 0;
+    transform: translateX(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes row-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .user-details-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .user-details-specific {
+    flex-direction: column;
+  }
+  .specific-left,
+  .specific-right {
+    width: 100%;
+    margin: 14px auto;
+  }
+  .member-profile-content,
+  .member-activebooks-content,
+  .member-reservedbooks-content,
+  .member-history-content {
+    margin: 10px 12px 24px;
+  }
+}

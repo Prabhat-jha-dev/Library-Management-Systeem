@@ -1,0 +1,48 @@
+.reservedbooks-container{
+    background-color: rgb(16,25,13);
+    padding: var(--space-section-y) var(--space-section-x);
+    display: flex;
+    flex-direction: column;
+}
+
+.reservedbooks-table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0px auto;
+    padding: 15px!important;
+}
+  
+.reservedbooks-table td,.reservedbooks-table th {
+    border: 2px solid #696969;
+    text-align: left;
+    padding: 12px;
+    font-size: var(--fs-body);
+    background-color: #dddddd;
+}
+
+.reservedbooks-title{
+    color: rgb(238,129,30);
+    text-align: center;
+    font-size: var(--fs-section-title);
+    margin: 0 0 16px;
+}
+
+@media screen and (min-width: 1024px) {
+    .reservedbooks-container {
+        padding-left: 6vw;
+        padding-right: 6vw;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .reservedbooks-title {
+        font-size: var(--fs-section-title-mobile);
+    }
+    .reservedbooks-table td,
+    .reservedbooks-table th {
+        padding: 10px;
+        font-size: 0.92rem;
+    }
+}

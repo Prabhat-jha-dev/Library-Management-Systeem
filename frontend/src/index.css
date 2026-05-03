@@ -1,0 +1,62 @@
+ :root {
+  --fs-section-title: 2.25rem;
+  --fs-section-title-mobile: 1.75rem;
+  --fs-body-lg: 1.05rem;
+  --fs-body: 0.98rem;
+  --space-section-y: 52px;
+  --space-section-x: 20px;
+  --radius-card: 12px;
+  --shadow-soft: 0 6px 18px rgba(0, 0, 0, 0.08);
+  --btn-height: 42px;
+  --btn-radius: 10px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: wheat;
+}
+
+.App.with-header {
+  padding-top: 80px;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.btn-ui {
+  min-height: var(--btn-height);
+  border-radius: var(--btn-radius);
+  border: 1px solid #1f3d59;
+  background: #1f3d59;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-ui:hover {
+  background: #295680;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.12);
+}
+
+.btn-ui:disabled {
+  background: #aeb8c2;
+  border-color: #aeb8c2;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-ui:focus-visible {
+  outline: 2px solid #f6c27b;
+  outline-offset: 2px;
+}

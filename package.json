@@ -1,0 +1,13 @@
+{
+  "name": "library-management-system-mern",
+  "private": true,
+  "scripts": {
+    "predev": "kill-port 3000 4000",
+    "dev": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend start\"",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "kill-port": "^2.0.1"
+  }
+}

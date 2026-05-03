@@ -1,0 +1,30 @@
+.system-status {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.system-status.live {
+  background: #e8f7ec;
+  color: #1c6f3f;
+  border-bottom: 1px solid #bde5c9;
+}
+
+.system-status.offline {
+  background: #fff5e8;
+  color: #935d10;
+  border-bottom: 1px solid #ffd9ab;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}

@@ -1,0 +1,150 @@
+.books-page{
+    min-height: 100vh;
+    width: 100%;
+    background-color: wheat;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.books-header {
+    max-width: 1100px;
+    margin: 20px auto 10px;
+}
+
+.books-header h2 {
+    margin: 0;
+    color: #1f2f43;
+}
+
+.books-header p {
+    margin: 8px 0 0;
+    color: #455a75;
+}
+
+.books{
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    padding: 15px;
+    max-width: 1100px;
+}
+
+.book-card{
+    display: flex;
+    flex-direction: column;
+    box-sizing: content-box;
+    height: auto;
+    width: auto;
+    align-items: center;
+    padding: 25px;
+    margin: 10px;
+    -webkit-box-shadow: 0px 2px 4px -1px rgba(0, 0, 0, 0.2), 0px 4px 5px 0px rgba(0, 0, 0, 0.14), 0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+    box-shadow: 0px 2px 4px -1px rgba(0, 0, 0, 0.2), 0px 4px 5px 0px rgba(0, 0, 0, 0.14), 0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+    border-radius: 15px;
+    background-color: rgb(238, 238, 238);
+    min-height: 460px;
+}
+
+.book-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 25px!important;
+    border-radius: 18px;
+}
+
+.book-card img:hover{
+    transform: scale(1.05);
+    transition: all ease 1.3s;
+}
+
+.bookcard-title{
+    word-wrap: break-word;
+    text-align: center;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.bookcard-author{
+    color: rgb(141, 140, 140);
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.bookcard-publisher {
+    color: #6f7680;
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+.bookcard-category{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bookcard-category p{
+    padding: 7px 12px;
+    background-color: lightgray;
+    font-weight: 600;
+    margin: 0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.bookcard-actions {
+    margin-top: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.book-action-btn {
+    margin-top: 0;
+    padding: 11px 12px;
+    width: auto;
+    position: relative;
+    z-index: 2;
+    pointer-events: auto;
+}
+
+.availability-btn {
+    background: #2d6b48;
+    border-color: #2d6b48;
+}
+
+.availability-btn:hover {
+    background: #24593c;
+}
+
+.book-action-btn:hover {
+    background: #275178;
+}
+
+.book-action-btn:disabled {
+    background: #b4b9bf;
+}
+
+@media screen and (max-width: 768px) {
+    .bookcard-actions {
+        grid-template-columns: 1fr;
+    }
+}
+
+.books-message {
+    max-width: 1100px;
+    margin: 10px auto;
+    padding: 10px 14px;
+    background: #f6f7f9;
+    border: 1px solid #dfe3ea;
+    border-radius: 8px;
+}
+
+.books-message.error {
+    color: #8f1d1d;
+    background: #fdecec;
+    border-color: #f7c7c7;
+}

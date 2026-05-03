@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+.about-box{
+    background: linear-gradient(120deg, #08130e 0%, #12261f 100%);
+    padding: var(--space-section-y) 0;
+}
+
+/* Mobile View */
+@media screen and (max-width: 768px){
+    .about-data{
+        display: grid;
+    }   
+    .about-data p{
+        margin-left: 16px;
+        margin-right: 16px;
+        font-size: 0.95rem;
+        font-family:'Poppins', sans-serif ;
+        text-align: justify;
+        padding: 15px;
+        color: rgb(220,225,219);
+    }
+}
+
+/* Desktop View */
+.about-title{
+    color: #ff9d2e;
+    text-align: center;
+    font-size: var(--fs-section-title);
+    padding: 15px;
+    font-weight: 700;
+}
+
+.about-img img{
+    width: 100%;
+    max-width: 700px;
+    border-radius: 16px;
+    padding: 15px;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+}
+
+@media screen and (min-width:768px) {
+    .about-data p{
+        margin-left: 50px;
+        margin-right: 50px;
+        font-size: var(--fs-body-lg);
+        line-height: 1.65;
+        font-family:'Poppins', sans-serif ;
+        text-align: justify;
+        color: rgb(220,225,219);
+        padding: 15px;
+    }
+    .about-data{
+        display: grid;
+        grid-template-columns: 50% 50%;
+        align-items: center;
+    } 
+}
+
+@media screen and (max-width: 768px) {
+    .about-title {
+        font-size: var(--fs-section-title-mobile);
+    }
+}
